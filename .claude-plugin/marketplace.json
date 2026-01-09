@@ -1,0 +1,19 @@
+{
+  "name": "cc-history-search",
+  "owner": {
+    "name": "Misha Malyshev"
+  },
+  "metadata": {
+    "description": "Claude Code plugin for searching past conversation sessions"
+  },
+  "plugins": [
+    {
+      "name": "cc-history-search",
+      "source": "./",
+      "description": "Search past Claude Code sessions with keyword/regex patterns, date filtering, and session retrieval",
+      "version": "1.0.0",
+      "keywords": ["history", "search", "sessions", "recall"],
+      "category": "productivity"
+    }
+  ]
+}

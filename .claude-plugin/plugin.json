@@ -3,6 +3,6 @@
   "description": "Search past Claude Code sessions with keyword/regex patterns",
   "version": "1.0.0",
   "author": {
-    "name": "Claude Code Plugin"
+    "name": "Misha Malyshev"
   }
 }

@@ -1,6 +1,15 @@
 # cc-history-search
 
-A Claude Code plugin for searching past conversation sessions.
+A dead-simple Claude Code plugin for searching past conversations. No fancy FTS or vector DBs, just straightforward file searches. Zero deps, no setup - install and forget.
+
+Auto-injects session count and dates on startup so Claude knows what's there without reloading everything. Adds a `search_past_chats` skill for quick keyword searches of your past convos in `~/.claude/projects/`.
+
+## Installation
+
+```
+/plugin marketplace add mlshv/cc-history-search
+/plugin install cc-history-search@cc-history-search
+```
 
 ## Features
 
@@ -11,14 +20,6 @@ A Claude Code plugin for searching past conversation sessions.
 - **Context display** - Show surrounding messages for matches
 - **Session retrieval** - Get full conversation content by session ID
 - **Auto-invoked skill** - Claude automatically searches when you ask about past conversations
-
-## Installation
-
-```bash
-claude --plugin-dir /path/to/cc-history-search
-```
-
-Or add to your plugin marketplace for persistent installation.
 
 ## Usage
 
@@ -126,11 +127,6 @@ cc-history-search/
 │       └── SKILL.md          # Model-invoked skill
 └── package.json
 ```
-
-## Requirements
-
-- Claude Code v1.0.33+
-- Node.js 14+
 
 ## License
 

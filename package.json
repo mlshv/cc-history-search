@@ -1,0 +1,22 @@
+{
+  "name": "cc-history-search",
+  "version": "1.0.0",
+  "description": "Claude Code plugin for searching past conversation sessions",
+  "main": "scripts/search-history.js",
+  "bin": {
+    "cc-history-search": "./scripts/search-history.js"
+  },
+  "scripts": {
+    "search": "node scripts/search-history.js"
+  },
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "history",
+    "search"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -37,7 +37,7 @@ function parseArgs(args) {
 }
 
 function getProjectHistoryPath(cwd) {
-  const projectSlug = cwd.replace(/\//g, '-');
+  const projectSlug = cwd.replace(/[\/\.]/g, '-');
   return path.join(os.homedir(), '.claude', 'projects', projectSlug);
 }
 
